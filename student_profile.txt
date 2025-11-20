@@ -1,0 +1,9 @@
+----- Student Profile -----
+Name: anuroop singh aro5ra 
+Roll No: 2501660001
+Course: bca cybersecurity 
+University: kr manglam 
+City: gurugram 
+Age: 22
+Hobby: music 
+----------------------------
